@@ -1,9 +1,0 @@
-# On Apache hosting this sends naztechltd.com/starlink straight to the shop with a proper 301 redirect.
-# If the host doesn't use Apache, this file is simply ignored and index.html does the redirect instead.
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteRule ^(.*)$ https://starlink.naztechltd.com/$1 [R=301,L,QSA]
-</IfModule>
-<IfModule !mod_rewrite.c>
-  Redirect 301 /starlink https://starlink.naztechltd.com
-</IfModule>
