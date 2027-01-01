@@ -2281,3 +2281,39 @@ section {
   }
 }
 
+
+/* Room for the Starlink menu item on laptop-width screens (phones and wide screens unchanged) */
+@media (min-width: 992px) and (max-width: 1399px) {
+  .navbar>ul>li {
+    padding-left: 18px;
+  }
+  .navbar .getstarted,
+  .navbar .getstarted:focus {
+    margin-left: 18px;
+    padding: 9px 18px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .navbar>ul>li {
+    padding-left: 13px;
+  }
+  .navbar a,
+  .navbar a:focus {
+    font-size: 13px;
+  }
+  .navbar .getstarted,
+  .navbar .getstarted:focus {
+    margin-left: 12px;
+    padding: 8px 14px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1099px) {
+  .navbar>ul>li {
+    padding-left: 9px;
+  }
+  .navbar .getstarted,
+  .navbar .getstarted:focus {
+    margin-left: 8px;
+    padding: 7px 12px;
+  }
+}
