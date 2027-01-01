@@ -2317,3 +2317,73 @@ section {
     padding: 7px 12px;
   }
 }
+
+/* Starlink menu item: teal outlined pill with a satellite icon, filled on hover or when its section is in view */
+.navbar .nav-starlink,
+.navbar .nav-starlink:focus {
+  gap: 6px;
+  justify-content: center;
+  padding: 6px 14px;
+  border: 1.5px solid #13b5b1;
+  border-radius: 999px;
+  color: #ffffff;
+  background: rgba(19, 181, 177, 0.16);
+  animation: nzStarlinkGlow 2.8s ease-in-out infinite;
+}
+.navbar .nav-starlink i {
+  margin-left: 0;
+  font-size: 14px;
+  line-height: 1;
+  color: #7ff0ec;
+}
+.navbar .nav-starlink:before {
+  display: none;
+}
+.navbar .nav-starlink:hover,
+.navbar .nav-starlink.active,
+.navbar li:hover>.nav-starlink {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(135deg, #13b5b1 0%, #0f6fed 100%);
+}
+.navbar .nav-starlink:hover i,
+.navbar .nav-starlink.active i,
+.navbar li:hover>.nav-starlink i {
+  color: #ffffff;
+}
+@keyframes nzStarlinkGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(19, 181, 177, 0.35); }
+  50% { box-shadow: 0 0 0 6px rgba(19, 181, 177, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .navbar .nav-starlink { animation: none; }
+}
+.navbar-mobile .nav-starlink,
+.navbar-mobile .nav-starlink:focus {
+  width: max-content;
+  margin: 6px 20px;
+  padding: 8px 16px;
+  color: #0b6b68;
+  background: rgba(19, 181, 177, 0.12);
+}
+.navbar-mobile .nav-starlink i {
+  color: #0f8f8c;
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .navbar .nav-starlink,
+  .navbar .nav-starlink:focus {
+    padding: 4px 10px;
+  }
+  .navbar .nav-starlink i {
+    display: none;
+  }
+}
+@media (min-width: 992px) and (max-width: 1099px) {
+  .navbar>ul>li {
+    padding-left: 8px;
+  }
+  .navbar .nav-starlink,
+  .navbar .nav-starlink:focus {
+    padding: 4px 9px;
+  }
+}
